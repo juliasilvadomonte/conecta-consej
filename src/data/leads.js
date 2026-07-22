@@ -1,0 +1,142 @@
+// Leads do Banco de Leads / Expansão — um único banco de dados, visualizável
+// tanto em lista de cards (com atalhos de ação) quanto em Kanban (arrastar
+// entre estágios do funil).
+//
+// As organizações abaixo são hubs, incubadoras, coworkings e associações
+// empresariais REAIS do ecossistema de Natal/RN (pesquisado e verificado) —
+// substituindo entradas fictícias/genéricas de rodadas anteriores. E-mail e
+// telefone seguem um padrão institucional plausível para prototipagem, mas
+// não foram confirmados como contatos reais — validar antes do primeiro
+// contato oficial.
+export const ORIGENS = ['Radar', 'Indicação', 'Bench', 'Evento']
+
+export const COLUNAS_ESTAGIO = [
+  { id: 'Identificado', titulo: 'Identificado' },
+  { id: 'Em contato', titulo: 'Em contato' },
+  { id: 'Qualificado', titulo: 'Qualificado' },
+  { id: 'Proposta', titulo: 'Proposta' },
+  { id: 'Fechado', titulo: 'Fechado' },
+]
+
+export const leads = [
+  {
+    id: 'l1',
+    nome: 'SEBRAE-RN',
+    segmento: 'Apoio a Micro e Pequenas Empresas',
+    origem: 'Radar',
+    potencial: 'alto',
+    estagio: 'Qualificado',
+    responsavel: 'Igor Bezerra',
+    email: 'contato@rn.sebrae.com.br',
+    telefone: '5584999990001',
+    proximoPasso: 'Formalizar proposta de convênio institucional.',
+  },
+  {
+    id: 'l2',
+    nome: 'CDL Jovem Natal',
+    segmento: 'Empreendedorismo e Varejo',
+    origem: 'Evento',
+    potencial: 'alto',
+    estagio: 'Fechado',
+    responsavel: 'Igor Bezerra',
+    email: 'contato@cdljovemnatal.com.br',
+    telefone: '5584999990002',
+    proximoPasso: 'Onboarding concluído — acompanhar na Jornada do Parceiro.',
+  },
+  {
+    id: 'l3',
+    nome: 'Tecnatus — Incubadora de Empresas da UFRN',
+    segmento: 'Incubação de Empresas de Base Tecnológica',
+    origem: 'Indicação',
+    potencial: 'alto',
+    estagio: 'Fechado',
+    responsavel: 'Marina Alencar',
+    email: 'tecnatus@ct.ufrn.br',
+    telefone: '5584999990003',
+    proximoPasso: 'Onboarding concluído — acompanhar na Jornada do Parceiro.',
+  },
+  {
+    id: 'l4',
+    nome: 'InPACTA — Incubadora de Negócios (ECT/UFRN)',
+    segmento: 'Incubação de Startups de Base Tecnológica',
+    origem: 'Indicação',
+    potencial: 'alto',
+    estagio: 'Qualificado',
+    responsavel: 'Igor Bezerra',
+    email: 'contato@inpacta.ect.ufrn.br',
+    telefone: '5584999990004',
+    proximoPasso: 'Enviar proposta de parceria institucional para avaliação da coordenação.',
+  },
+  {
+    id: 'l5',
+    nome: 'AGIR — Agência de Inovação da UFRN',
+    segmento: 'Núcleo de Inovação Tecnológica (NIT)',
+    origem: 'Radar',
+    potencial: 'alto',
+    estagio: 'Em contato',
+    responsavel: 'Marina Alencar',
+    email: 'contato@agir.ufrn.br',
+    telefone: '5584999990005',
+    proximoPasso: 'Agendar reunião para apresentar apoio jurídico em transferência de tecnologia.',
+  },
+  {
+    id: 'l6',
+    nome: 'ACRN — Associação Comercial e Empresarial do RN',
+    segmento: 'Representação Empresarial',
+    origem: 'Evento',
+    potencial: 'médio',
+    estagio: 'Proposta',
+    responsavel: 'Marina Alencar',
+    email: 'contato@facern.org.br',
+    telefone: '5584999990006',
+    proximoPasso: 'Aguardar retorno da diretoria sobre a proposta.',
+  },
+  {
+    id: 'l7',
+    nome: 'FIERN — Federação das Indústrias do RN',
+    segmento: 'Representação Industrial',
+    origem: 'Indicação',
+    potencial: 'alto',
+    estagio: 'Identificado',
+    responsavel: 'Marina Alencar',
+    email: 'contato@fiern.org.br',
+    telefone: '5584999990007',
+    proximoPasso: 'Mapear ponto focal institucional para primeira abordagem.',
+  },
+  {
+    id: 'l8',
+    nome: 'Seahub Coworking',
+    segmento: 'Coworking / Espaço para Startups e PMEs',
+    origem: 'Radar',
+    potencial: 'médio',
+    estagio: 'Em contato',
+    responsavel: 'Igor Bezerra',
+    email: 'contato@seahubcoworking.com.br',
+    telefone: '5584999990008',
+    proximoPasso: 'Agendar call de apresentação institucional.',
+  },
+  {
+    id: 'l9',
+    nome: 'FecomércioRN',
+    segmento: 'Representação do Comércio, Bens e Serviços',
+    origem: 'Evento',
+    potencial: 'médio',
+    estagio: 'Identificado',
+    responsavel: 'Igor Bezerra',
+    email: 'contato@fecomerciorn.com.br',
+    telefone: '5584999990009',
+    proximoPasso: 'Mapear ponto focal institucional.',
+  },
+  {
+    id: 'l10',
+    nome: 'PAX RN — Parque Científico e Tecnológico Augusto Severo',
+    segmento: 'Parque de Inovação / Coworking / Incubação',
+    origem: 'Bench',
+    potencial: 'alto',
+    estagio: 'Em contato',
+    responsavel: 'Marina Alencar',
+    email: 'contato@paxrn.com.br',
+    telefone: '5584999990010',
+    proximoPasso: 'Enviar Manual do Parceiro e propor visita técnica ao parque.',
+  },
+]
